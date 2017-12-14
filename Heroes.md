@@ -1,10 +1,12 @@
 ## The Executioner
 
-fast lightweight gunslinger
+a lightweight gunslinger
+fast and agile
 
 ## The Muscle
 
-slow heavy melee fighter
+slow heavy melee fighter 
+strong and robust
 
 ## The Mastermind
 

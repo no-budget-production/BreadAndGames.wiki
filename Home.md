@@ -1,4 +1,4 @@
 # Welcome to the BreadAndGames wiki!
 
-more coming soon...
+[https://github.com/no-budget-production/BreadAndGames/wiki/Heroes](Heroes)
 
